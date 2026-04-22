@@ -1,0 +1,9 @@
+*.class
+*.bin
+*.html
+*.xml
+build/
+*.jar
+*.css
+*.properties
+
